@@ -1,0 +1,22 @@
+# Maven build artifacts
+target/
+*.jar
+*.war
+
+# IDE and Project metadata
+.idea/
+.mvn/
+.github/
+.vscode/
+*.iml
+*.log
+
+# Source control and OS files
+.git/
+.gitignore
+.gitattributes
+.DS_Store
+
+# Docker specific
+Dockerfile
+Dockerrun.aws.json
